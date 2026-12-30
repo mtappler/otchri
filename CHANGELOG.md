@@ -5,6 +5,9 @@ or module. Bugs that are still open are in [AGENTS.md](AGENTS.md#open-bugs).
 
 ## 2026-12-30
 
+- add: `demo/weblocks`, input and output mappers for the Web Locks API of Chrome 159 and Firefox 161, driven over
+  WebDriver, with the learned models and a report: Chrome leaves shared requests waiting after the exclusive request
+  ahead of them is aborted. The finding is in `FINDINGS.md`.
 - change: use input mapper and output mapper throughout Otchri. The MCP tool is now `set_input_mapper`, the guide
   topics are `input_mapper` and `output_mapper`, and tool arguments and results use names such as
   `input_mappers`, `input_mapper_id` and `output_mapper_id`. New Python sources subclass

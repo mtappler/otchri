@@ -219,3 +219,12 @@ uv 0.11.2 and 0.14.0, models of up to 68 states.
   https://github.com/astral-sh/uv/issues/21854
 - **`uv remove` uninstalls packages that another extra, group or workspace member still declares.** Known upstream and
   open: https://github.com/astral-sh/uv/issues/9012 (reported there for groups).
+
+## Web Locks: Chrome and Firefox (`demo/weblocks/`)
+
+Chrome 159.0.8154.112 and Firefox 161.0.1, headless on Linux, models of up to 27 states.
+
+- **Chrome: shared requests stay pending after the exclusive request ahead of them is aborted**, or its frame is
+  removed, although only shared holders exist. Later shared requests queue behind them until a release. The
+  specification removes the request and then processes the queue (<https://w3c.github.io/web-locks/>); Firefox grants
+  the shared request. No existing report found. Not filed.
