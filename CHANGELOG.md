@@ -5,6 +5,8 @@ or module. Bugs that are still open are in [AGENTS.md](AGENTS.md#open-bugs).
 
 ## 2026-12-30
 
+- add: `demo/botbowl`, input and output mappers for scripted scenes of the Blood Bowl engine botbowl, with the harness,
+  reproductions and learned models. Five findings are in `FINDINGS.md`.
 - add: `demo/weblocks`, input and output mappers for the Web Locks API of Chrome 159 and Firefox 161, driven over
   WebDriver, with the learned models and a report: Chrome leaves shared requests waiting after the exclusive request
   ahead of them is aborted. The finding is in `FINDINGS.md`.

@@ -228,3 +228,14 @@ Chrome 159.0.8154.112 and Firefox 161.0.1, headless on Linux, models of up to 27
   removed, although only shared holders exist. Later shared requests queue behind them until a release. The
   specification removes the request and then processes the queue (<https://w3c.github.io/web-locks/>); Firefox grants
   the shared request. No existing report found. Not filed.
+
+## BotBowl: a Blood Bowl engine (`demo/botbowl/`)
+
+botbowl at commit `3e550bd`, scripted game scenes, models of up to 247 states. None filed from this work.
+
+- **A Thrall stunned by a blood-lust bite can still be activated**, and can stand up while still stunned.
+- **A chain push into a player with Stand Firm raises `AssertionError`.** Known upstream:
+  https://github.com/njustesen/botbowl/issues/244
+- **The forward model cannot undo a Throw Team-Mate:** `Game.revert` raises `TypeError`.
+- **A ball carrier thrown off the pitch keeps the ball**, with no throw-in and no turnover.
+- **Using Wrestle after picking Both Down raises `AttributeError`.**
